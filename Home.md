@@ -3,3 +3,4 @@ Welcome to the Miyata-family wiki!
 きょうは宮田一家におよばれしています。
 実験
 千駄ヶ谷2-32-1 松任谷ビル5F
+こんにちは
