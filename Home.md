@@ -5,3 +5,5 @@ Welcome to the Miyata-family wiki!
 千駄ヶ谷2-32-1 松任谷ビル5F
 こんにちは
 鍋が楽しみです
+
+わわわわわ
